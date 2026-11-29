@@ -1,0 +1,73 @@
+{
+  "_id": "dakar_auto_motos",
+  "startUrl": [
+    "https://dakar-auto.com/senegal/motos-and-scooters-3?&page=[1-55]"
+  ],
+  "selectors": [
+    {
+      "id": "listing",
+      "type": "SelectorElement",
+      "parentSelectors": [
+        "_root"
+      ],
+      "selector": "div:has(> h2 > a[href*='/annonce-'])",
+      "multiple": true,
+      "delay": 0
+    },
+    {
+      "id": "title",
+      "type": "SelectorText",
+      "parentSelectors": [
+        "listing"
+      ],
+      "selector": "h2",
+      "multiple": false,
+      "delay": 0,
+      "regex": ""
+    },
+    {
+      "id": "category",
+      "type": "SelectorText",
+      "parentSelectors": [
+        "listing"
+      ],
+      "selector": "h4",
+      "multiple": false,
+      "delay": 0,
+      "regex": ""
+    },
+    {
+      "id": "price",
+      "type": "SelectorText",
+      "parentSelectors": [
+        "listing"
+      ],
+      "selector": "h3",
+      "multiple": false,
+      "delay": 0,
+      "regex": ""
+    },
+    {
+      "id": "listing_text",
+      "type": "SelectorText",
+      "parentSelectors": [
+        "listing"
+      ],
+      "selector": "_parent_",
+      "multiple": false,
+      "delay": 0,
+      "regex": ""
+    },
+    {
+      "id": "listing_url",
+      "type": "SelectorElementAttribute",
+      "parentSelectors": [
+        "listing"
+      ],
+      "selector": "h2 a",
+      "multiple": false,
+      "delay": 0,
+      "extractAttribute": "href"
+    }
+  ]
+}
